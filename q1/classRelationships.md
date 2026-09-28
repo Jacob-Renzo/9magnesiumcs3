@@ -30,4 +30,6 @@ The multiplicity I chose is one-to-one. because one specific individual Facebook
 ### How did you implement the relationship in Python?
 I implemented the relationship by adding a facebook_account attribute to the TikTokAccount class. This attribute stores the actual FacebookAccount object instead of only storing its username or display name. I also created a linkFacebook() method that assigns the FacebookAccount object to the attribute. 
 ### Why did you store an object reference instead of copying its data?
+I stored an object reference because the relationship should connect the actual objects. This allows the TikTokAccount object to access the FacebookAccount object's data directly.
 ### If your relationship uses many, why is a list appropriate?
+My relationship does not use many, so I did not use a list. I chose a one-to-one relationship because one TikTokAccount is connected to one FacebookAccount in my system. 
