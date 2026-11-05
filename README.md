@@ -17,3 +17,7 @@
 [OOPActPartII](q1/classAttributesMethods.md)
 
 [OOPACTPartIII](q1/classRelationships.md)
+
+[OOPACTPartIV](q1/advancedRelationships.md)
+
+[sg8_encapsulation.py](q1/encapsulation.py)
