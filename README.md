@@ -23,3 +23,9 @@
 [sg8_encapsulation.py](q1/encapsulation.py)
 
 [sg9_inheritance.py](q1/sg9_inheritance.py)
+
+[sg10_methodoverriding](q1/sg10_methodoverriding.py)
+
+[activity1_polymorphism](q1/activity1_polymorphism.py)
+
+[activity2_polymorphism](q1/activity2_polymorphism.py)
